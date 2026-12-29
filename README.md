@@ -10,25 +10,33 @@
 
 Each project has its own site. Select a picture to open it.
 
-<a href="https://udovi.com/contractor-websites/"><picture>
+<a href="https://udovi.com/contractor-websites/">
+<picture>
   <source media="(max-width: 600px)" srcset="images/websites-phone.svg">
   <img src="images/websites.svg" alt="Websites for contractors. Taking new clients. Designed from scratch for each trade, then hosted and kept up to date." width="100%">
-</picture></a>
+</picture>
+</a>
 
-<a href="https://udovi.com/app/"><picture>
+<a href="https://udovi.com/app/">
+<picture>
   <source media="(max-width: 600px)" srcset="images/app-phone.svg">
   <img src="images/app.svg" alt="The Udovi phone app. In daily use. A job search app for iPhone with live alerts, an inbox and a calendar." width="100%">
-</picture></a>
+</picture>
+</a>
 
-<a href="https://udovi.com/search-engine/"><picture>
+<a href="https://udovi.com/search-engine/">
+<picture>
   <source media="(max-width: 600px)" srcset="images/engine-phone.svg">
   <img src="images/engine.svg" alt="The search engine. Running around the clock. It reads more than 130,000 hiring sites on a $5-a-month hosting plan." width="100%">
-</picture></a>
+</picture>
+</a>
 
-<a href="https://udovi.com/inbox-alerts/"><picture>
+<a href="https://udovi.com/inbox-alerts/">
+<picture>
   <source media="(max-width: 600px)" srcset="images/inbox-phone.svg">
   <img src="images/inbox.svg" alt="Inbox alerts. Running every five minutes. It sorts incoming email and only interrupts for what needs an answer." width="100%">
-</picture></a>
+</picture>
+</a>
 
 ## Designer, developer and the person who keeps it running
 
