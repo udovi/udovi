@@ -47,7 +47,7 @@ Each project has its own site. Select a picture to open it.
 | **Back-end systems** | Around-the-clock work on small budgets, with JavaScript, Cloudflare Workers, databases and Python. |
 | **Data collection** | One system that understands more than 30 different hiring platforms. |
 | **Automation** | Email, calendars, phones and web services, connected so the repeat work does itself. |
-| **Testing and upkeep** | More than 100 automated tests on the app, and every release can be undone. |
+| **Testing and upkeep** | About 500 automated tests run on every change, and every release can be undone. |
 
 ## Have something that needs building?
 
